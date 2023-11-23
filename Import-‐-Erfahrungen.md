@@ -8,7 +8,7 @@ Datenbank: immobilien
 Schema: public
 
 ## Versuch Import mit ogr2ogr
-Datenwerden eingelesen, aber es erfolgt ein grundsätzliches Mapping aller daten auf varchar - was die Auswertung unnötig verkompliziert
+Daten werden eingelesen, aber es erfolgt ein grundsätzliches Mapping aller daten auf varchar - was die Auswertung unnötig verkompliziert
 
 ## Versuch eines Gesamtimports über FME
 * Excel Daten lassen sich prima lesen und angucken
@@ -16,6 +16,9 @@ Datenwerden eingelesen, aber es erfolgt ein grundsätzliches Mapping aller daten
 * z.T. Varianten bzw. unvollständige Daten (z.B. Anteil 1/)
 
 Bei automatisierter Erzeugung der Datenbanktabelle mit FME werden offensichtlich nicht alle Einträge zur Ermittlung der Feldlängen/des datentypens beachtet, so dass viele Fehler entstehen
+
+## Import mit knime
+Bei knime lässt sich der 'Feldscan' auf alle Daten erweitern, so dass auch die korrekten Feldtypen importiert werden können. Wichtig ist es, beim Reader die Scan die gesamte Tabelle zu betrachten
 
 => Alternative:
 
